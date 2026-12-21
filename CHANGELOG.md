@@ -6,6 +6,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- **Breaking:** Updated the `Pure.Primitives.Bool.Operations` dependency from
+  0.6.0 to 1.0.0, whose types throw `NotSupportedException` from `Equals`.
+  Compare `BoolValue` instead, and use `x is null`. The conditions in this
+  package are unaffected.
+
 ## [0.1.0-preview.0.4.0] — 2026-11-11
 
 - Added `net11.0` as an additional target framework.
